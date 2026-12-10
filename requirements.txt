@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+fastapi>=0.116,<1
+httpx>=0.28,<1
+opencv-python-headless>=4.10,<6
+pymupdf>=1.26,<2
+python-multipart>=0.0.22,<1
+uvicorn>=0.35,<1
